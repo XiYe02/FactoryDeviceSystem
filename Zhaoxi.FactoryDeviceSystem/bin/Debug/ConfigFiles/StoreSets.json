@@ -1,0 +1,1 @@
+[{"ParaText":"温度","ParaType":"Temperature","FirstPosition":0,"ReadType":"DWord"},{"ParaText":"压力","ParaType":"Pressure","FirstPosition":36,"ReadType":"DWord"},{"ParaText":"功率","ParaType":"Power","FirstPosition":72,"ReadType":"Word"},{"ParaText":"速度","ParaType":"Speed","FirstPosition":90,"ReadType":"Word"}]
